@@ -1,0 +1,78 @@
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environment
+.venv/
+env/
+venv/
+
+# Jupyter Notebooks checkpoint
+.ipynb_checkpoints/
+
+# ----- IDE & Editor -----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ----- Data & Outputs -----
+data/*
+!data/README.md        # keep file structure document if needed
+
+outputs/*
+!outputs/.gitkeep      # keep folder structure
+logs/*
+!logs/.gitkeep
+
+# ----- Temporary, Cache, & Logs -----
+.DS_Store
+*.log
+*.tmp
+*.temp
+*.bak
+
+# ----- Compiled Text & Binaries -----
+*.pdf
+*.docx
+*.eml
+*.msg
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.db
+*.sqlite
+*.sqlite3
+
+# You can allow sample files if needed:
+#!data/sample1.pdf
+
+# ----- Environment & Security -----
+.env
+.env.*
+*.pem
+*.key
+*.crt
+
+# ----- Docker -----
+*.pid
+# If you generate docker volumes inside the repo:
+volumes/
+
+# ----- Streamlit Cache -----
+.streamlit/
+
+# ----- Reports -----
+qc_report.json
+metadata_summary.json
+manifest.json
+
+# ----- Dependencies -----
+*.egg-info/
+dist/
+build/
